@@ -1,3 +1,4 @@
+//this is blog page
 blogs= [
         {
             title: "How to get started with python",
