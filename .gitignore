@@ -1,0 +1,12 @@
+# Node / Express projects
+node_modules/
+.env
+dist/
+build/
+*.log
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
