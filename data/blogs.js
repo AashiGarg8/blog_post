@@ -39,4 +39,3 @@ blogs= [
     ]
 
 module.exports = blogs
-//
